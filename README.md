@@ -1,4 +1,4 @@
-# Pedro Brancalhao
+# Pedro Branks
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=Linkedin)](https://www.linkedin.com/in/pedro-b-a2a039a4/)
 [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:pedroaugusto466@gmail.com)](mailto:pedroaugusto466@gmail.com)
