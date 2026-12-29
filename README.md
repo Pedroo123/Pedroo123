@@ -13,8 +13,19 @@
 I'm a **Senior Full Stack Engineer and Tech Lead** at [**Itaú**](https://www.itau.com.br/), working across front end, back end, databases and delivery tooling.
 
 - 💬 &nbsp;Ask me about anything **JavaScript / TypeScript**
-- ✍️ &nbsp;I write on [Medium](https://medium.com/@pedroaugusto466)
 - 📫 &nbsp;Reach me on [LinkedIn](https://www.linkedin.com/in/pedro-b-a2a039a4/) or by [email](mailto:pedroaugusto466@gmail.com)
+
+## ✍️ Writing
+
+<p align="center">
+  <a href="https://medium.com/@pedroaugusto466"><img src="./assets/medium.svg" alt="I write on Medium. Read my articles" width="100%" /></a>
+</p>
+
+**Latest articles** (in Portuguese)
+
+- 🐶 [Coloquei um cachorro para passear no meu Linux](https://medium.com/@pedroaugusto466/coloquei-um-cachorro-para-passear-no-meu-linux-0eefeee5f692): I put a dog out for a walk on my Linux
+- 📈 [Ganhar menos foi o primeiro passo para chegar à liderança técnica](https://medium.com/@pedroaugusto466/a-evolu%C3%A7%C3%A3o-de-um-qa-para-sdet-para-um-dev-full-stack-e-tech-lead-25c5dce11f85): Earning less was my first step to technical leadership
+- 🔍 [Sobre a área de Qualidade de software](https://medium.com/@pedroaugusto466/sobre-a-%C3%A1rea-de-qualidade-de-software-f76a8a87038c): On the field of software quality
 
 ## 🚀 Main stack
 
