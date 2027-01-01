@@ -3,19 +3,19 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pedro-b-a2a039a4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNWg0VjIxSDN6TTkuNSA5LjVoMy44djEuNmguMWMuNS0xIDEuOC0xLjkgMy43LTEuOSA0IDAgNC43IDIuNiA0LjcgNlYyMWgtNHYtNS4xYzAtMS4yIDAtMi44LTEuNy0yLjhzLTIgMS4zLTIgMi43VjIxaC00eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
-  <a href="mailto:pedroaugusto466@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://medium.com/@pedroaugusto466"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.linkedin.com/in/pedro-b-a2a039a4/"><img src="https://img.shields.io/badge/LinkedIn-34145C?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNWg0VjIxSDN6TTkuNSA5LjVoMy44djEuNmguMWMuNS0xIDEuOC0xLjkgMy43LTEuOSA0IDAgNC43IDIuNiA0LjcgNlYyMWgtNHYtNS4xYzAtMS4yIDAtMi44LTEuNy0yLjhzLTIgMS4zLTIgMi43VjIxaC00eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
+  <a href="mailto:pedroaugusto466@gmail.com"><img src="https://img.shields.io/badge/Email-C43868?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://medium.com/@pedroaugusto466"><img src="https://img.shields.io/badge/Medium-FC9450?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
 </p>
 
-## 👋 About me
+## <img src="./assets/title-about.svg" alt="About me" width="100%" />
 
 I'm a **Senior Full Stack Engineer and Tech Lead** at [**Itaú**](https://www.itau.com.br/), working across front end, back end, databases and delivery tooling.
 
 - 💬 &nbsp;Ask me about anything **JavaScript / TypeScript**
 - 📫 &nbsp;Reach me on [LinkedIn](https://www.linkedin.com/in/pedro-b-a2a039a4/) or by [email](mailto:pedroaugusto466@gmail.com)
 
-## ✍️ Writing
+## <img src="./assets/title-writing.svg" alt="Writing" width="100%" />
 
 <p align="center">
   <a href="https://medium.com/@pedroaugusto466"><img src="./assets/medium.svg" alt="I write on Medium. Read my articles" width="100%" /></a>
@@ -27,13 +27,13 @@ I'm a **Senior Full Stack Engineer and Tech Lead** at [**Itaú**](https://www.it
 - 📈 [Ganhar menos foi o primeiro passo para chegar à liderança técnica](https://medium.com/@pedroaugusto466/a-evolu%C3%A7%C3%A3o-de-um-qa-para-sdet-para-um-dev-full-stack-e-tech-lead-25c5dce11f85): Earning less was my first step to technical leadership
 - 🔍 [Sobre a área de Qualidade de software](https://medium.com/@pedroaugusto466/sobre-a-%C3%A1rea-de-qualidade-de-software-f76a8a87038c): On the field of software quality
 
-## 🚀 Main stack
+## <img src="./assets/title-stack.svg" alt="Main stack" width="100%" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,cs,angular" alt="JavaScript, TypeScript, C#, Angular" height="64" />
 </p>
 
-## 🛠️ Toolbox
+## <img src="./assets/title-toolbox.svg" alt="Toolbox" width="100%" />
 
 <table align="center">
   <tr>
@@ -84,5 +84,5 @@ I'm a **Senior Full Stack Engineer and Tech Lead** at [**Itaú**](https://www.it
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pedroo123&style=flat-square&color=0e75b6&label=Profile+views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=pedroo123&style=flat-square&color=c43868&label=High+score+%28views%29" alt="Profile views" />
 </p>
